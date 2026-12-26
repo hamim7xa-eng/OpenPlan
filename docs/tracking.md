@@ -55,7 +55,7 @@ For example, take a 10-day task with a baseline cost of 1,600. Halfway through, 
 
 After updating progress, open the **Late & slipping tasks** report to see which tasks need attention. Each listed task is labelled with the problem the report found:
 
-- **Behind schedule** — by the status date, the task has earned less progress than the current plan planned for it (its % complete is behind where it should be by now).
+- **Behind schedule** — by the status date, less of the task is complete than its current dates say. It is shown when the plan has a status date or a baseline.
 - **Slipped** — the task's forecast finish is later than its baseline finish, so it is expected to end after the date originally agreed.
 - **Misses deadline** — the task's forecast finish falls after its deadline, so it will not meet that fixed date unless something changes.
 
